@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "896979938629",
+    "project_id": "firstsolar-5e3f2",
+    "storage_bucket": "firstsolar-5e3f2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896979938629:android:7bc2867d365a2f4f12a22c",
+        "android_client_info": {
+          "package_name": "com.firstConnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjZynn9Z6UfNq8UObDaoVeGz3h9-lQMi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896979938629:android:a8fee11c6366e54812a22c",
+        "android_client_info": {
+          "package_name": "com.firstconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjZynn9Z6UfNq8UObDaoVeGz3h9-lQMi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896979938629:android:666eb38bdcea0e1e12a22c",
+        "android_client_info": {
+          "package_name": "com.firstconnectsandbox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjZynn9Z6UfNq8UObDaoVeGz3h9-lQMi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
